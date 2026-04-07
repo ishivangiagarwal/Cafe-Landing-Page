@@ -2,9 +2,6 @@
 
 A modern, responsive, and visually appealing landing page for a boutique cafe. This project focuses on high-quality UI design and a seamless user experience across all devices.
 
-## 🚀 Live Demo
-[Insert your GitHub Pages link here]
-
 ## ✨ Features
 * **Fully Responsive Design:** Optimized for mobile, tablet, and desktop views using CSS Media Queries.
 * **Modern UI:** Clean aesthetic with a coffee-inspired color palette (Cream, Gold, and Deep Brown).
